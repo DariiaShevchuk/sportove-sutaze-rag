@@ -1,0 +1,20 @@
+{
+  "source_file": "Sportove_sutaze_WEB_simple.owl",
+  "source_sha256": "17458cccc8ce30d33a681c022a7cb38e249f542d667b835b4c1efa260441f508",
+  "xml_parse": "ok",
+  "counts": {
+    "Class": 36,
+    "ObjectProperty": 10,
+    "DatatypeProperty": 2,
+    "NamedIndividual": 26
+  },
+  "exported_records": 74,
+  "scope": "Explicit named declarations, comments, direct named superclasses, property descriptions and individual assertions.",
+  "not_performed": [
+    "OWL logical consistency checking",
+    "OWL inference",
+    "SPARQL querying",
+    "vector indexing"
+  ],
+  "original_owl_modified": false
+}

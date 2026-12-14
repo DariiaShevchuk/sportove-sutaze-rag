@@ -1,0 +1,523 @@
+[ONTO01:Sport]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Sport (Sport).
+Opis: Šport alebo športová disciplína.
+
+[ONTO01:IndividualnySport]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: IndividualnySport (IndividualnySport).
+Opis: Individuálne športy v zjednodušenej klasifikácii modelu.
+Priama nadtrieda: Sport.
+
+[ONTO01:KolektivnySport]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: KolektivnySport (KolektivnySport).
+Opis: Tímové športy v zjednodušenej klasifikácii modelu.
+Priama nadtrieda: Sport.
+
+[ONTO01:Atletika]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Atletika (Atletika).
+Opis: Atletické disciplíny; tento model rozvíja najmä beh.
+Priama nadtrieda: IndividualnySport.
+
+[ONTO01:Beh]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Beh (Beh).
+Opis: Bežecké disciplíny.
+Priama nadtrieda: Atletika.
+
+[ONTO01:Plavanie]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Plavanie (Plavanie).
+Opis: Plavecké disciplíny.
+Priama nadtrieda: IndividualnySport.
+
+[ONTO01:Tenis]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Tenis (Tenis).
+Opis: V tomto modeli tenisová dvojhra.
+Priama nadtrieda: IndividualnySport.
+
+[ONTO01:Futbal]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Futbal (Futbal).
+Opis: Futbalové disciplíny.
+Priama nadtrieda: KolektivnySport.
+
+[ONTO01:Basketbal]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Basketbal (Basketbal).
+Opis: Basketbalové disciplíny.
+Priama nadtrieda: KolektivnySport.
+
+[ONTO01:Volejbal]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Volejbal (Volejbal).
+Opis: Volejbalové disciplíny; priestor na ďalšie rozšírenie.
+Priama nadtrieda: KolektivnySport.
+
+[ONTO01:Osoba]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Osoba (Osoba).
+Opis: Človek v modeli športových súťaží.
+
+[ONTO01:Sportovec]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Sportovec (Sportovec).
+Opis: Športovec sa venuje aspoň jednej športovej disciplíne.
+Priama nadtrieda: Osoba.
+
+[ONTO01:Trener]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Trener (Trener).
+Opis: Osoba, ktorá môže trénovať tím.
+Priama nadtrieda: Osoba.
+
+[ONTO01:Rozhodca]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Rozhodca (Rozhodca).
+Opis: Osoba, ktorá môže rozhodovať súťaž.
+Priama nadtrieda: Osoba.
+
+[ONTO01:SportovecDo18Rokov]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: SportovecDo18Rokov (SportovecDo18Rokov).
+Opis: Športovec vo veku od 0 do 17 rokov. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.
+Priama nadtrieda: Sportovec.
+Modelová veková trieda nenahrádza oficiálne kategórie športového zväzu.
+
+[ONTO01:SportovecOd18Do39Rokov]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: SportovecOd18Do39Rokov (SportovecOd18Do39Rokov).
+Opis: Športovec vo veku od 18 do 39 rokov vrátane. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.
+Priama nadtrieda: Sportovec.
+Modelová veková trieda nenahrádza oficiálne kategórie športového zväzu.
+
+[ONTO01:SportovecOd40Rokov]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: SportovecOd40Rokov (SportovecOd40Rokov).
+Opis: Športovec vo veku aspoň 40 rokov. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.
+Priama nadtrieda: Sportovec.
+Modelová veková trieda nenahrádza oficiálne kategórie športového zväzu.
+
+[ONTO01:Sutaz]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Sutaz (Sutaz).
+Opis: Športové podujatie, ktoré má športovú disciplínu a miesto konania.
+
+[ONTO01:Turnaj]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Turnaj (Turnaj).
+Opis: Súťaž organizovaná ako turnaj.
+Priama nadtrieda: Sutaz.
+
+[ONTO01:Liga]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Liga (Liga).
+Opis: Súťaž organizovaná ako liga.
+Priama nadtrieda: Sutaz.
+
+[ONTO01:Preteky]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Preteky (Preteky).
+Opis: Súťaž organizovaná ako preteky.
+Priama nadtrieda: Sutaz.
+
+[ONTO01:FutbalovyTurnaj]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: FutbalovyTurnaj (FutbalovyTurnaj).
+Opis: Turnaj, ktorý má aspoň jednu disciplínu typu Futbal a má iba futbalové disciplíny.
+Priama nadtrieda: Turnaj.
+
+[ONTO01:BasketbalovyTurnaj]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: BasketbalovyTurnaj (BasketbalovyTurnaj).
+Opis: Turnaj s basketbalovou disciplínou; všetky jeho disciplíny sú basketbalové.
+Priama nadtrieda: Turnaj.
+
+[ONTO01:TenisovyTurnaj]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: TenisovyTurnaj (TenisovyTurnaj).
+Opis: Turnaj s tenisovou disciplínou; všetky jeho disciplíny sú tenisové.
+Priama nadtrieda: Turnaj.
+
+[ONTO01:BezeckePreteky]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: BezeckePreteky (BezeckePreteky).
+Opis: Preteky s bežeckou disciplínou; všetky ich disciplíny sú bežecké.
+Priama nadtrieda: Preteky.
+
+[ONTO01:PlaveckePreteky]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: PlaveckePreteky (PlaveckePreteky).
+Opis: Preteky s plaveckou disciplínou; všetky ich disciplíny sú plavecké.
+Priama nadtrieda: Preteky.
+
+[ONTO01:SutazNaSlovensku]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: SutazNaSlovensku (SutazNaSlovensku).
+Opis: Súťaž, ktorá má krajinaKonania s presnou hodnotou Slovensko.
+Priama nadtrieda: Sutaz.
+
+[ONTO01:Tim]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Tim (Tim).
+Opis: Športový tím. Jeho členovia sú športovci.
+
+[ONTO01:FutbalovyTim]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: FutbalovyTim (FutbalovyTim).
+Opis: Futbalový tím.
+Priama nadtrieda: Tim.
+
+[ONTO01:BasketbalovyTim]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: BasketbalovyTim (BasketbalovyTim).
+Opis: Basketbalový tím.
+Priama nadtrieda: Tim.
+
+[ONTO01:Sportovisko]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Sportovisko (Sportovisko).
+Opis: Miesto, kde sa môže konať športová súťaž.
+
+[ONTO01:Stadion]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Stadion (Stadion).
+Opis: Štadión.
+Priama nadtrieda: Sportovisko.
+
+[ONTO01:SportovaHala]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: SportovaHala (SportovaHala).
+Opis: Športová hala.
+Priama nadtrieda: Sportovisko.
+
+[ONTO01:Plavaren]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: Plavaren (Plavaren).
+Opis: Plaváreň.
+Priama nadtrieda: Sportovisko.
+
+[ONTO01:BezeckaTrat]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: BezeckaTrat (BezeckaTrat).
+Opis: Bežecká trať.
+Priama nadtrieda: Sportovisko.
+
+[ONTO01:TenisovyKurt]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Trieda: TenisovyKurt (TenisovyKurt).
+Opis: Tenisový kurt.
+Priama nadtrieda: Sportovisko.
+
+[ONTO01:maSport]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: maSport (maSport).
+Opis: Súťaž má športovú disciplínu.
+Doména: Sutaz.
+Rozsah: Sport.
+
+[ONTO01:venujeSaSportu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: venujeSaSportu (venujeSaSportu).
+Opis: Športovec sa venuje športovej disciplíne.
+Doména: Sportovec.
+Rozsah: Sport.
+
+[ONTO01:jeClenomTimu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: jeClenomTimu (jeClenomTimu).
+Opis: Športovec je členom tímu; inverzná vlastnosť k maClena.
+Doména: Sportovec.
+Rozsah: Tim.
+Inverzná vlastnosť: maClena.
+
+[ONTO01:maClena]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: maClena (maClena).
+Opis: Tím má športovca ako člena.
+Doména: Tim.
+Rozsah: Sportovec.
+
+[ONTO01:zucastnujeSa]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: zucastnujeSa (zucastnujeSa).
+Opis: Športovec alebo tím sa zúčastňuje súťaže.
+Rozsah: Sutaz.
+Inverzná vlastnosť: maUcastnika.
+
+[ONTO01:maUcastnika]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: maUcastnika (maUcastnika).
+Opis: Súťaž má športovca alebo tím ako účastníka.
+Doména: Sutaz.
+
+[ONTO01:konaSaNa]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: konaSaNa (konaSaNa).
+Opis: Súťaž sa koná na športovisku.
+Doména: Sutaz.
+Rozsah: Sportovisko.
+
+[ONTO01:trenujeTim]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: trenujeTim (trenujeTim).
+Opis: Tréner trénuje tím.
+Doména: Trener.
+Rozsah: Tim.
+Inverzná vlastnosť: maTrenera.
+
+[ONTO01:maTrenera]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: maTrenera (maTrenera).
+Opis: Tím má trénera.
+Doména: Tim.
+Rozsah: Trener.
+
+[ONTO01:rozhodujeSutaz]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Objektová vlastnosť: rozhodujeSutaz (rozhodujeSutaz).
+Opis: Rozhodca rozhoduje súťaž.
+Doména: Rozhodca.
+Rozsah: Sutaz.
+
+[ONTO01:vek]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Dátová vlastnosť: vek (vek).
+Opis: Vek osoby v celých rokoch. V tomto modeli má osoba najviac jednu hodnotu veku.
+Doména: Osoba.
+Rozsah: nonNegativeInteger.
+
+[ONTO01:krajinaKonania]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Dátová vlastnosť: krajinaKonania (krajinaKonania).
+Opis: Názov krajiny, kde sa koná súťaž. Ukážková hodnota: Slovensko.
+Doména: Sutaz.
+Rozsah: string.
+
+[ONTO01:Futbal_11v11]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Futbal_11v11 (Futbal 11v11).
+Opis: Ukážková disciplína v zjednodušenom školskom modeli.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Futbal_11v11 patrí do triedy Futbal.
+
+[ONTO01:Basketbal_5v5]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Basketbal_5v5 (Basketbal 5v5).
+Opis: Ukážková disciplína v zjednodušenom školskom modeli.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Basketbal_5v5 patrí do triedy Basketbal.
+
+[ONTO01:Beh_5km]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Beh_5km (Beh 5km).
+Opis: Ukážková disciplína v zjednodušenom školskom modeli.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Beh_5km patrí do triedy Beh.
+
+[ONTO01:Plavanie_100mVolnySposob]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Plavanie_100mVolnySposob (Plavanie 100mVolnySposob).
+Opis: Ukážková disciplína v zjednodušenom školskom modeli.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Plavanie_100mVolnySposob patrí do triedy Plavanie.
+
+[ONTO01:Tenis_Dvojhra]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Tenis_Dvojhra (Tenis Dvojhra).
+Opis: Ukážková disciplína v zjednodušenom školskom modeli.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Tenis_Dvojhra patrí do triedy Tenis.
+
+[ONTO01:Adam_Novak]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Adam_Novak (Adam Novak).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Adam_Novak patrí do triedy Sportovec.
+Adam_Novak - venujeSaSportu - Futbal_11v11.
+Adam_Novak - zucastnujeSa - FutbalovyTurnaj_2026.
+Adam_Novak - jeClenomTimu - FK_Mesto.
+Adam_Novak - vek - 16.
+Adam_Novak patrí do triedy SportovecDo18Rokov.
+
+[ONTO01:Eva_Kovacova]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Eva_Kovacova (Eva Kovacova).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Eva_Kovacova patrí do triedy Sportovec.
+Eva_Kovacova - venujeSaSportu - Basketbal_5v5.
+Eva_Kovacova - zucastnujeSa - BasketbalovyTurnaj_2026.
+Eva_Kovacova - jeClenomTimu - BK_Univerzita.
+Eva_Kovacova - vek - 18.
+Eva_Kovacova patrí do triedy SportovecOd18Do39Rokov.
+
+[ONTO01:Martin_Horvath]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Martin_Horvath (Martin Horvath).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Martin_Horvath patrí do triedy Sportovec.
+Martin_Horvath - venujeSaSportu - Beh_5km.
+Martin_Horvath - zucastnujeSa - MestskyBeh_2026.
+Martin_Horvath - vek - 22.
+Martin_Horvath patrí do triedy SportovecOd18Do39Rokov.
+
+[ONTO01:Lucia_Balikova]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Lucia_Balikova (Lucia Balikova).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Lucia_Balikova patrí do triedy Sportovec.
+Lucia_Balikova - venujeSaSportu - Plavanie_100mVolnySposob.
+Lucia_Balikova - zucastnujeSa - PlaveckePreteky_2026.
+Lucia_Balikova - vek - 39.
+Lucia_Balikova patrí do triedy SportovecOd18Do39Rokov.
+
+[ONTO01:Peter_Svoboda]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Peter_Svoboda (Peter Svoboda).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Peter_Svoboda patrí do triedy Sportovec.
+Peter_Svoboda - venujeSaSportu - Tenis_Dvojhra.
+Peter_Svoboda - zucastnujeSa - TenisovyTurnaj_2026.
+Peter_Svoboda - vek - 40.
+Peter_Svoboda patrí do triedy SportovecOd40Rokov.
+
+[ONTO01:Trener_Futbalu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Trener_Futbalu (Trener Futbalu).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Trener_Futbalu patrí do triedy Trener.
+Trener_Futbalu - trenujeTim - FK_Mesto.
+
+[ONTO01:Trener_Basketbalu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Trener_Basketbalu (Trener Basketbalu).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Trener_Basketbalu patrí do triedy Trener.
+Trener_Basketbalu - trenujeTim - BK_Univerzita.
+
+[ONTO01:Rozhodca_Futbalu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Rozhodca_Futbalu (Rozhodca Futbalu).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Rozhodca_Futbalu patrí do triedy Rozhodca.
+Rozhodca_Futbalu - rozhodujeSutaz - FutbalovyTurnaj_2026.
+
+[ONTO01:Rozhodca_Tenisu]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: Rozhodca_Tenisu (Rozhodca Tenisu).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+Rozhodca_Tenisu patrí do triedy Rozhodca.
+Rozhodca_Tenisu - rozhodujeSutaz - TenisovyTurnaj_2026.
+
+[ONTO01:FK_Mesto]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: FK_Mesto (FK Mesto).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+FK_Mesto patrí do triedy FutbalovyTim.
+FK_Mesto - zucastnujeSa - FutbalovyTurnaj_2026.
+
+[ONTO01:BK_Univerzita]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: BK_Univerzita (BK Univerzita).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+BK_Univerzita patrí do triedy BasketbalovyTim.
+BK_Univerzita - zucastnujeSa - BasketbalovyTurnaj_2026.
+
+[ONTO01:MestskyStadion]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: MestskyStadion (MestskyStadion).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+MestskyStadion patrí do triedy Stadion.
+
+[ONTO01:UniverzitnaHala]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: UniverzitnaHala (UniverzitnaHala).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+UniverzitnaHala patrí do triedy SportovaHala.
+
+[ONTO01:MestskaPlavaren]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: MestskaPlavaren (MestskaPlavaren).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+MestskaPlavaren patrí do triedy Plavaren.
+
+[ONTO01:ParkovaTrat]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: ParkovaTrat (ParkovaTrat).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+ParkovaTrat patrí do triedy BezeckaTrat.
+
+[ONTO01:MestskyTenisovyKurt]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: MestskyTenisovyKurt (MestskyTenisovyKurt).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+MestskyTenisovyKurt patrí do triedy TenisovyKurt.
+
+[ONTO01:FutbalovyTurnaj_2026]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: FutbalovyTurnaj_2026 (FutbalovyTurnaj 2026).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+FutbalovyTurnaj_2026 patrí do triedy Turnaj.
+FutbalovyTurnaj_2026 - maSport - Futbal_11v11.
+FutbalovyTurnaj_2026 - konaSaNa - MestskyStadion.
+FutbalovyTurnaj_2026 - krajinaKonania - Slovensko.
+
+[ONTO01:BasketbalovyTurnaj_2026]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: BasketbalovyTurnaj_2026 (BasketbalovyTurnaj 2026).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+BasketbalovyTurnaj_2026 patrí do triedy Turnaj.
+BasketbalovyTurnaj_2026 - maSport - Basketbal_5v5.
+BasketbalovyTurnaj_2026 - konaSaNa - UniverzitnaHala.
+BasketbalovyTurnaj_2026 - krajinaKonania - Slovensko.
+
+[ONTO01:TenisovyTurnaj_2026]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: TenisovyTurnaj_2026 (TenisovyTurnaj 2026).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+TenisovyTurnaj_2026 patrí do triedy Turnaj.
+TenisovyTurnaj_2026 - maSport - Tenis_Dvojhra.
+TenisovyTurnaj_2026 - konaSaNa - MestskyTenisovyKurt.
+TenisovyTurnaj_2026 - krajinaKonania - Slovensko.
+
+[ONTO01:MestskyBeh_2026]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: MestskyBeh_2026 (MestskyBeh 2026).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+MestskyBeh_2026 patrí do triedy Preteky.
+MestskyBeh_2026 - maSport - Beh_5km.
+MestskyBeh_2026 - konaSaNa - ParkovaTrat.
+MestskyBeh_2026 - krajinaKonania - Slovensko.
+
+[ONTO01:PlaveckePreteky_2026]
+Zdroj: školská ontológia Športové súťaže; zjednodušený model.
+Jedinec: PlaveckePreteky_2026 (PlaveckePreteky 2026).
+Opis: Fiktívny príklad na účely školského projektu.
+Údaj je súčasťou školského modelu; fiktívny príklad nie je výsledkom skutočnej súťaže.
+PlaveckePreteky_2026 patrí do triedy Preteky.
+PlaveckePreteky_2026 - maSport - Plavanie_100mVolnySposob.
+PlaveckePreteky_2026 - konaSaNa - MestskaPlavaren.
+PlaveckePreteky_2026 - krajinaKonania - Slovensko.

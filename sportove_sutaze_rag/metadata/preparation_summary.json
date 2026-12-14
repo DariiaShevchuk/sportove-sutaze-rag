@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-25",
+  "pdf_count": 10,
+  "pdf_pages": 867,
+  "pdf_languages": {
+    "sk": 8,
+    "en": 2
+  },
+  "ontology_records": 74,
+  "chunk_count": 1938,
+  "application_code_implemented": true,
+  "bundled_index_mode": "lexical",
+  "real_ollama_inference_verified": false
+}

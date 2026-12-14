@@ -1,0 +1,616 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns="https://example.org/ontologies/sportove-sutaze#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xml:base="https://example.org/ontologies/sportove-sutaze">
+    <owl:Ontology rdf:about="https://example.org/ontologies/sportove-sutaze">
+        <owl:versionIRI rdf:resource="https://example.org/ontologies/sportove-sutaze/1.3-web-simple" />
+        <rdfs:label xml:lang="sk">Športové súťaže</rdfs:label>
+        <rdfs:comment xml:lang="sk">Školská ontológia športových súťaží pre jednoduché úpravy vo WebProtégé. Obsahuje 36 tried, 10 objektových vlastností, 2 dátové vlastnosti a 26 pomenovaných jednotlivcov. Všetky konkrétne osoby, tímy, športoviská a podujatia sú fiktívne príklady. Tri vekové skupiny sú iba kategórie tohto modelu, nie oficiálne súťažné kategórie. Príklady športovcov sú do vekových skupín zaradené explicitne. Táto webová verzia neobsahuje definície s číselnými dátovými rozsahmi ani vlastné dátové typy. Zmena veku sama o sebe nemení priradenú vekovú triedu; tú treba upraviť ručne. Ostatné definície športových súťaží a inverzné vlastnosti zostávajú zachované.</rdfs:comment>
+    </owl:Ontology>
+    <!--Object properties: relationships between individuals-->
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#maSport">
+        <rdfs:label xml:lang="sk">maSport</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž má športovú disciplínu.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#venujeSaSportu">
+        <rdfs:label xml:lang="sk">venujeSaSportu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec sa venuje športovej disciplíne.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#jeClenomTimu">
+        <rdfs:label xml:lang="sk">jeClenomTimu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec je členom tímu; inverzná vlastnosť k maClena.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+        <owl:inverseOf rdf:resource="https://example.org/ontologies/sportove-sutaze#maClena" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#maClena">
+        <rdfs:label xml:lang="sk">maClena</rdfs:label>
+        <rdfs:comment xml:lang="sk">Tím má športovca ako člena.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#zucastnujeSa">
+        <rdfs:label xml:lang="sk">zucastnujeSa</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec alebo tím sa zúčastňuje súťaže.</rdfs:comment>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Tim" />
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <owl:inverseOf rdf:resource="https://example.org/ontologies/sportove-sutaze#maUcastnika" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#maUcastnika">
+        <rdfs:label xml:lang="sk">maUcastnika</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž má športovca alebo tím ako účastníka.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Tim" />
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#konaSaNa">
+        <rdfs:label xml:lang="sk">konaSaNa</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž sa koná na športovisku.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#trenujeTim">
+        <rdfs:label xml:lang="sk">trenujeTim</rdfs:label>
+        <rdfs:comment xml:lang="sk">Tréner trénuje tím.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Trener" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+        <owl:inverseOf rdf:resource="https://example.org/ontologies/sportove-sutaze#maTrenera" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#maTrenera">
+        <rdfs:label xml:lang="sk">maTrenera</rdfs:label>
+        <rdfs:comment xml:lang="sk">Tím má trénera.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Trener" />
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://example.org/ontologies/sportove-sutaze#rozhodujeSutaz">
+        <rdfs:label xml:lang="sk">rozhodujeSutaz</rdfs:label>
+        <rdfs:comment xml:lang="sk">Rozhodca rozhoduje súťaž.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Rozhodca" />
+        <rdfs:range rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+    </owl:ObjectProperty>
+    <!--Data properties: literal values-->
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologies/sportove-sutaze#vek">
+        <rdfs:label xml:lang="sk">vek</rdfs:label>
+        <rdfs:comment xml:lang="sk">Vek osoby v celých rokoch. V tomto modeli má osoba najviac jednu hodnotu veku.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Osoba" />
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger" />
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologies/sportove-sutaze#krajinaKonania">
+        <rdfs:label xml:lang="sk">krajinaKonania</rdfs:label>
+        <rdfs:comment xml:lang="sk">Názov krajiny, kde sa koná súťaž. Ukážková hodnota: Slovensko.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    </owl:DatatypeProperty>
+    <!--Classes and class expressions-->
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Sport">
+        <rdfs:label xml:lang="sk">Sport</rdfs:label>
+        <rdfs:comment xml:lang="sk">Šport alebo športová disciplína.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#IndividualnySport">
+        <rdfs:label xml:lang="sk">IndividualnySport</rdfs:label>
+        <rdfs:comment xml:lang="sk">Individuálne športy v zjednodušenej klasifikácii modelu.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#KolektivnySport">
+        <rdfs:label xml:lang="sk">KolektivnySport</rdfs:label>
+        <rdfs:comment xml:lang="sk">Tímové športy v zjednodušenej klasifikácii modelu.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Atletika">
+        <rdfs:label xml:lang="sk">Atletika</rdfs:label>
+        <rdfs:comment xml:lang="sk">Atletické disciplíny; tento model rozvíja najmä beh.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#IndividualnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Beh">
+        <rdfs:label xml:lang="sk">Beh</rdfs:label>
+        <rdfs:comment xml:lang="sk">Bežecké disciplíny.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Atletika" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Plavanie">
+        <rdfs:label xml:lang="sk">Plavanie</rdfs:label>
+        <rdfs:comment xml:lang="sk">Plavecké disciplíny.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#IndividualnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Tenis">
+        <rdfs:label xml:lang="sk">Tenis</rdfs:label>
+        <rdfs:comment xml:lang="sk">V tomto modeli tenisová dvojhra.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#IndividualnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Futbal">
+        <rdfs:label xml:lang="sk">Futbal</rdfs:label>
+        <rdfs:comment xml:lang="sk">Futbalové disciplíny.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#KolektivnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Basketbal">
+        <rdfs:label xml:lang="sk">Basketbal</rdfs:label>
+        <rdfs:comment xml:lang="sk">Basketbalové disciplíny.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#KolektivnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Volejbal">
+        <rdfs:label xml:lang="sk">Volejbal</rdfs:label>
+        <rdfs:comment xml:lang="sk">Volejbalové disciplíny; priestor na ďalšie rozšírenie.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#KolektivnySport" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Osoba">
+        <rdfs:label xml:lang="sk">Osoba</rdfs:label>
+        <rdfs:comment xml:lang="sk">Človek v modeli športových súťaží.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Sportovec">
+        <rdfs:label xml:lang="sk">Sportovec</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec sa venuje aspoň jednej športovej disciplíne.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Osoba" />
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#venujeSaSportu" />
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Trener">
+        <rdfs:label xml:lang="sk">Trener</rdfs:label>
+        <rdfs:comment xml:lang="sk">Osoba, ktorá môže trénovať tím.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Osoba" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Rozhodca">
+        <rdfs:label xml:lang="sk">Rozhodca</rdfs:label>
+        <rdfs:comment xml:lang="sk">Osoba, ktorá môže rozhodovať súťaž.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Osoba" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecDo18Rokov">
+        <rdfs:label xml:lang="sk">SportovecDo18Rokov</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec vo veku od 0 do 17 rokov. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecOd18Do39Rokov">
+        <rdfs:label xml:lang="sk">SportovecOd18Do39Rokov</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec vo veku od 18 do 39 rokov vrátane. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecOd40Rokov">
+        <rdfs:label xml:lang="sk">SportovecOd40Rokov</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športovec vo veku aspoň 40 rokov. Členstvo v tejto triede sa v tejto verzii uvádza explicitne; nevypočítava sa automaticky z vlastnosti vek.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Sutaz">
+        <rdfs:label xml:lang="sk">Sutaz</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športové podujatie, ktoré má športovú disciplínu a miesto konania.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Sport" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#konaSaNa" />
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Turnaj">
+        <rdfs:label xml:lang="sk">Turnaj</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž organizovaná ako turnaj.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Liga">
+        <rdfs:label xml:lang="sk">Liga</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž organizovaná ako liga.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Preteky">
+        <rdfs:label xml:lang="sk">Preteky</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž organizovaná ako preteky.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj">
+        <rdfs:label xml:lang="sk">FutbalovyTurnaj</rdfs:label>
+        <rdfs:comment xml:lang="sk">Turnaj, ktorý má aspoň jednu disciplínu typu Futbal a má iba futbalové disciplíny.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Futbal" />
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Futbal" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#BasketbalovyTurnaj">
+        <rdfs:label xml:lang="sk">BasketbalovyTurnaj</rdfs:label>
+        <rdfs:comment xml:lang="sk">Turnaj s basketbalovou disciplínou; všetky jeho disciplíny sú basketbalové.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Basketbal" />
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Basketbal" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#TenisovyTurnaj">
+        <rdfs:label xml:lang="sk">TenisovyTurnaj</rdfs:label>
+        <rdfs:comment xml:lang="sk">Turnaj s tenisovou disciplínou; všetky jeho disciplíny sú tenisové.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Tenis" />
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Tenis" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#BezeckePreteky">
+        <rdfs:label xml:lang="sk">BezeckePreteky</rdfs:label>
+        <rdfs:comment xml:lang="sk">Preteky s bežeckou disciplínou; všetky ich disciplíny sú bežecké.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Preteky" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Preteky" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Beh" />
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Beh" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#PlaveckePreteky">
+        <rdfs:label xml:lang="sk">PlaveckePreteky</rdfs:label>
+        <rdfs:comment xml:lang="sk">Preteky s plaveckou disciplínou; všetky ich disciplíny sú plavecké.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Preteky" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Preteky" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavanie" />
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maSport" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavanie" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#SutazNaSlovensku">
+        <rdfs:label xml:lang="sk">SutazNaSlovensku</rdfs:label>
+        <rdfs:comment xml:lang="sk">Súťaž, ktorá má krajinaKonania s presnou hodnotou Slovensko.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#krajinaKonania" />
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Tim">
+        <rdfs:label xml:lang="sk">Tim</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športový tím. Jeho členovia sú športovci.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologies/sportove-sutaze#maClena" />
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#FutbalovyTim">
+        <rdfs:label xml:lang="sk">FutbalovyTim</rdfs:label>
+        <rdfs:comment xml:lang="sk">Futbalový tím.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#BasketbalovyTim">
+        <rdfs:label xml:lang="sk">BasketbalovyTim</rdfs:label>
+        <rdfs:comment xml:lang="sk">Basketbalový tím.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Tim" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Sportovisko">
+        <rdfs:label xml:lang="sk">Sportovisko</rdfs:label>
+        <rdfs:comment xml:lang="sk">Miesto, kde sa môže konať športová súťaž.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Stadion">
+        <rdfs:label xml:lang="sk">Stadion</rdfs:label>
+        <rdfs:comment xml:lang="sk">Štadión.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#SportovaHala">
+        <rdfs:label xml:lang="sk">SportovaHala</rdfs:label>
+        <rdfs:comment xml:lang="sk">Športová hala.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#Plavaren">
+        <rdfs:label xml:lang="sk">Plavaren</rdfs:label>
+        <rdfs:comment xml:lang="sk">Plaváreň.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#BezeckaTrat">
+        <rdfs:label xml:lang="sk">BezeckaTrat</rdfs:label>
+        <rdfs:comment xml:lang="sk">Bežecká trať.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:Class>
+    <owl:Class rdf:about="https://example.org/ontologies/sportove-sutaze#TenisovyKurt">
+        <rdfs:label xml:lang="sk">TenisovyKurt</rdfs:label>
+        <rdfs:comment xml:lang="sk">Tenisový kurt.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+    </owl:Class>
+    <owl:AllDisjointClasses>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sport" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Osoba" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sutaz" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Tim" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Sportovisko" />
+        </owl:members>
+    </owl:AllDisjointClasses>
+    <owl:AllDisjointClasses>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecDo18Rokov" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecOd18Do39Rokov" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#SportovecOd40Rokov" />
+        </owl:members>
+    </owl:AllDisjointClasses>
+    <!--Named individuals: fictional examples, not real records-->
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Futbal_11v11">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Futbal" />
+        <rdfs:label xml:lang="sk">Futbal_11v11</rdfs:label>
+        <rdfs:comment xml:lang="sk">Ukážková disciplína v zjednodušenom školskom modeli.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Basketbal_5v5">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Basketbal" />
+        <rdfs:label xml:lang="sk">Basketbal_5v5</rdfs:label>
+        <rdfs:comment xml:lang="sk">Ukážková disciplína v zjednodušenom školskom modeli.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Beh_5km">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Beh" />
+        <rdfs:label xml:lang="sk">Beh_5km</rdfs:label>
+        <rdfs:comment xml:lang="sk">Ukážková disciplína v zjednodušenom školskom modeli.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Plavanie_100mVolnySposob">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavanie" />
+        <rdfs:label xml:lang="sk">Plavanie_100mVolnySposob</rdfs:label>
+        <rdfs:comment xml:lang="sk">Ukážková disciplína v zjednodušenom školskom modeli.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Tenis_Dvojhra">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Tenis" />
+        <rdfs:label xml:lang="sk">Tenis_Dvojhra</rdfs:label>
+        <rdfs:comment xml:lang="sk">Ukážková disciplína v zjednodušenom školskom modeli.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Adam_Novak">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:label xml:lang="sk">Adam_Novak</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <venujeSaSportu rdf:resource="https://example.org/ontologies/sportove-sutaze#Futbal_11v11" />
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj_2026" />
+        <jeClenomTimu rdf:resource="https://example.org/ontologies/sportove-sutaze#FK_Mesto" />
+        <vek rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">16</vek>
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovecDo18Rokov" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Eva_Kovacova">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:label xml:lang="sk">Eva_Kovacova</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <venujeSaSportu rdf:resource="https://example.org/ontologies/sportove-sutaze#Basketbal_5v5" />
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#BasketbalovyTurnaj_2026" />
+        <jeClenomTimu rdf:resource="https://example.org/ontologies/sportove-sutaze#BK_Univerzita" />
+        <vek rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">18</vek>
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovecOd18Do39Rokov" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Martin_Horvath">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:label xml:lang="sk">Martin_Horvath</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <venujeSaSportu rdf:resource="https://example.org/ontologies/sportove-sutaze#Beh_5km" />
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#MestskyBeh_2026" />
+        <vek rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">22</vek>
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovecOd18Do39Rokov" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Lucia_Balikova">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:label xml:lang="sk">Lucia_Balikova</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <venujeSaSportu rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavanie_100mVolnySposob" />
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#PlaveckePreteky_2026" />
+        <vek rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">39</vek>
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovecOd18Do39Rokov" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Peter_Svoboda">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Sportovec" />
+        <rdfs:label xml:lang="sk">Peter_Svoboda</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <venujeSaSportu rdf:resource="https://example.org/ontologies/sportove-sutaze#Tenis_Dvojhra" />
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#TenisovyTurnaj_2026" />
+        <vek rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">40</vek>
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovecOd40Rokov" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Trener_Futbalu">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Trener" />
+        <rdfs:label xml:lang="sk">Trener_Futbalu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <trenujeTim rdf:resource="https://example.org/ontologies/sportove-sutaze#FK_Mesto" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Trener_Basketbalu">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Trener" />
+        <rdfs:label xml:lang="sk">Trener_Basketbalu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <trenujeTim rdf:resource="https://example.org/ontologies/sportove-sutaze#BK_Univerzita" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Rozhodca_Futbalu">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Rozhodca" />
+        <rdfs:label xml:lang="sk">Rozhodca_Futbalu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <rozhodujeSutaz rdf:resource="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj_2026" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#Rozhodca_Tenisu">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Rozhodca" />
+        <rdfs:label xml:lang="sk">Rozhodca_Tenisu</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <rozhodujeSutaz rdf:resource="https://example.org/ontologies/sportove-sutaze#TenisovyTurnaj_2026" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#FK_Mesto">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#FutbalovyTim" />
+        <rdfs:label xml:lang="sk">FK_Mesto</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj_2026" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#BK_Univerzita">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#BasketbalovyTim" />
+        <rdfs:label xml:lang="sk">BK_Univerzita</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <zucastnujeSa rdf:resource="https://example.org/ontologies/sportove-sutaze#BasketbalovyTurnaj_2026" />
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyStadion">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Stadion" />
+        <rdfs:label xml:lang="sk">MestskyStadion</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#UniverzitnaHala">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#SportovaHala" />
+        <rdfs:label xml:lang="sk">UniverzitnaHala</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#MestskaPlavaren">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavaren" />
+        <rdfs:label xml:lang="sk">MestskaPlavaren</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#ParkovaTrat">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#BezeckaTrat" />
+        <rdfs:label xml:lang="sk">ParkovaTrat</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyTenisovyKurt">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#TenisovyKurt" />
+        <rdfs:label xml:lang="sk">MestskyTenisovyKurt</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj_2026">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <rdfs:label xml:lang="sk">FutbalovyTurnaj_2026</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <maSport rdf:resource="https://example.org/ontologies/sportove-sutaze#Futbal_11v11" />
+        <konaSaNa rdf:resource="https://example.org/ontologies/sportove-sutaze#MestskyStadion" />
+        <krajinaKonania rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</krajinaKonania>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#BasketbalovyTurnaj_2026">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <rdfs:label xml:lang="sk">BasketbalovyTurnaj_2026</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <maSport rdf:resource="https://example.org/ontologies/sportove-sutaze#Basketbal_5v5" />
+        <konaSaNa rdf:resource="https://example.org/ontologies/sportove-sutaze#UniverzitnaHala" />
+        <krajinaKonania rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</krajinaKonania>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#TenisovyTurnaj_2026">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Turnaj" />
+        <rdfs:label xml:lang="sk">TenisovyTurnaj_2026</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <maSport rdf:resource="https://example.org/ontologies/sportove-sutaze#Tenis_Dvojhra" />
+        <konaSaNa rdf:resource="https://example.org/ontologies/sportove-sutaze#MestskyTenisovyKurt" />
+        <krajinaKonania rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</krajinaKonania>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyBeh_2026">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Preteky" />
+        <rdfs:label xml:lang="sk">MestskyBeh_2026</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <maSport rdf:resource="https://example.org/ontologies/sportove-sutaze#Beh_5km" />
+        <konaSaNa rdf:resource="https://example.org/ontologies/sportove-sutaze#ParkovaTrat" />
+        <krajinaKonania rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</krajinaKonania>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="https://example.org/ontologies/sportove-sutaze#PlaveckePreteky_2026">
+        <rdf:type rdf:resource="https://example.org/ontologies/sportove-sutaze#Preteky" />
+        <rdfs:label xml:lang="sk">PlaveckePreteky_2026</rdfs:label>
+        <rdfs:comment xml:lang="sk">Fiktívny príklad na účely školského projektu.</rdfs:comment>
+        <maSport rdf:resource="https://example.org/ontologies/sportove-sutaze#Plavanie_100mVolnySposob" />
+        <konaSaNa rdf:resource="https://example.org/ontologies/sportove-sutaze#MestskaPlavaren" />
+        <krajinaKonania rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovensko</krajinaKonania>
+    </owl:NamedIndividual>
+    <owl:AllDifferent>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Futbal_11v11" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Basketbal_5v5" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Beh_5km" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Plavanie_100mVolnySposob" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Tenis_Dvojhra" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Adam_Novak" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Eva_Kovacova" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Martin_Horvath" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Lucia_Balikova" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Peter_Svoboda" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Trener_Futbalu" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Trener_Basketbalu" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Rozhodca_Futbalu" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#Rozhodca_Tenisu" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#FK_Mesto" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#BK_Univerzita" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyStadion" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#UniverzitnaHala" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#MestskaPlavaren" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#ParkovaTrat" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyTenisovyKurt" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#FutbalovyTurnaj_2026" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#BasketbalovyTurnaj_2026" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#TenisovyTurnaj_2026" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#MestskyBeh_2026" />
+            <rdf:Description rdf:about="https://example.org/ontologies/sportove-sutaze#PlaveckePreteky_2026" />
+        </owl:distinctMembers>
+    </owl:AllDifferent>
+</rdf:RDF>

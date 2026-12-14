@@ -1,0 +1,238 @@
+{
+  "created_at": "2026-12-11T16:44:18.627464+00:00",
+  "mode": "lexical",
+  "embedding_model": null,
+  "generation_model": null,
+  "supported_questions": 13,
+  "questions_with_expected_source_at_5": 13,
+  "source_hit_rate_at_5": 1.0,
+  "metric_definition": "At least one expected document/entity among the top 5 retrieved chunks. Not answer accuracy or precision@5.",
+  "generation_evaluated": false,
+  "answer_correctness_evaluated": false,
+  "results": [
+    {
+      "id": "Q01",
+      "question": "Aký je štandardný hrací čas futbalového stretnutia?",
+      "expected_sources": [
+        "PDF01"
+      ],
+      "retrieved_ids": [
+        "PDF01:p0075:c000",
+        "PDF01:p0021:c000",
+        "PDF01:p0213:c001",
+        "PDF01:p0076:c001",
+        "PDF01:p0208:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q02",
+      "question": "Ako Súťažný poriadok SFZ definuje súťažný ročník?",
+      "expected_sources": [
+        "PDF02"
+      ],
+      "retrieved_ids": [
+        "PDF05:p0001:c000",
+        "PDF09:p0031:c000",
+        "PDF02:p0050:c000",
+        "PDF02:p0014:c001",
+        "PDF09:p0017:c002"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q03",
+      "question": "Koľko hráčov jedného družstva hrá na basketbalovom ihrisku?",
+      "expected_sources": [
+        "PDF03"
+      ],
+      "retrieved_ids": [
+        "PDF03:p0012:c000",
+        "PDF03:p0032:c000",
+        "PDF03:p0018:c000",
+        "PDF03:p0026:c000",
+        "PDF03:p0014:c001"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q04",
+      "question": "Ako sa počítajú body v štandardnej tenisovej hre?",
+      "expected_sources": [
+        "PDF04"
+      ],
+      "retrieved_ids": [
+        "PDF04:p0029:c001",
+        "PDF04:p0029:c000",
+        "PDF05:p0003:c000",
+        "PDF04:p0009:c000",
+        "PDF04:p0019:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q05",
+      "question": "Kedy sa začína a končí tenisová sezóna podľa Súťažného poriadku STZ?",
+      "expected_sources": [
+        "PDF05"
+      ],
+      "retrieved_ids": [
+        "PDF05:p0001:c000",
+        "PDF05:p0002:c000",
+        "PDF05:p0003:c000",
+        "PDF05:p0002:c001",
+        "PDF05:p0004:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q06",
+      "question": "Aké úlohy má štartér pri bežeckých súťažiach podľa atletických pravidiel?",
+      "expected_sources": [
+        "PDF06"
+      ],
+      "retrieved_ids": [
+        "PDF07:p0028:c001",
+        "PDF06:p0027:c000",
+        "PDF06:p0073:c001",
+        "PDF06:p0015:c000",
+        "PDF06:p0028:c001"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q07",
+      "question": "Kde sa podľa dokumentu Atletické súťaže 2026 konajú majstrovstvá SR v behu na 5 km na ceste?",
+      "expected_sources": [
+        "PDF07"
+      ],
+      "retrieved_ids": [
+        "PDF07:p0003:c001",
+        "PDF07:p0003:c000",
+        "PDF07:p0012:c000",
+        "PDF06:p0179:c000",
+        "PDF06:p0196:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q08",
+      "question": "Čo znamená voľný spôsob podľa pravidiel plávania?",
+      "expected_sources": [
+        "PDF08"
+      ],
+      "retrieved_ids": [
+        "PDF08:p0020:c002",
+        "PDF08:p0022:c002",
+        "PDF08:p0002:c000",
+        "PDF08:p0027:c000",
+        "PDF08:p0012:c001"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q09",
+      "question": "Ako Súťažný poriadok plávania SPF rozdeľuje súťaže?",
+      "expected_sources": [
+        "PDF09"
+      ],
+      "retrieved_ids": [
+        "PDF09:p0001:c000",
+        "PDF08:p0002:c000",
+        "PDF09:p0004:c002",
+        "PDF09:p0004:c001",
+        "PDF09:p0036:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q10",
+      "question": "Ako sa vyhráva set vo volejbale podľa pravidiel 2025-2028?",
+      "expected_sources": [
+        "PDF10"
+      ],
+      "retrieved_ids": [
+        "PDF10:p0013:c001",
+        "PDF10:p0001:c000",
+        "PDF10:p0002:c000",
+        "PDF10:p0064:c000",
+        "PDF10:p0030:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q11",
+      "question": "V ktorom tíme je Adam_Novak podľa našej ontológie?",
+      "expected_sources": [
+        "ONTO01:Adam_Novak"
+      ],
+      "retrieved_ids": [
+        "ONTO01:Adam_Novak",
+        "PDF03:p0096:c000",
+        "PDF03:p0064:c000",
+        "PDF03:p0016:c000",
+        "PDF03:p0012:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q12",
+      "question": "Kde sa koná TenisovyTurnaj_2026 podľa ontológie?",
+      "expected_sources": [
+        "ONTO01:TenisovyTurnaj_2026"
+      ],
+      "retrieved_ids": [
+        "ONTO01:TenisovyTurnaj_2026",
+        "ONTO01:TenisovyTurnaj",
+        "ONTO01:Rozhodca_Tenisu",
+        "ONTO01:BasketbalovyTurnaj_2026",
+        "ONTO01:FutbalovyTurnaj_2026"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q13",
+      "question": "Sú vekové triedy do 18, 18 až 39 a od 40 rokov v našej ontológii automaticky oficiálnymi kategóriami tenisu STZ?",
+      "expected_sources": [
+        "ONTO01:SportovecDo18Rokov",
+        "ONTO01:SportovecOd18Do39Rokov",
+        "ONTO01:SportovecOd40Rokov",
+        "PDF05"
+      ],
+      "retrieved_ids": [
+        "PDF05:p0002:c000",
+        "ONTO01:SportovecOd18Do39Rokov",
+        "ONTO01:SportovecOd40Rokov",
+        "ONTO01:Rozhodca_Tenisu",
+        "PDF05:p0003:c000"
+      ],
+      "any_expected_source_at_5": true
+    },
+    {
+      "id": "Q14",
+      "question": "Koľko gólov včera strelil Adam_Novak za FK_Mesto?",
+      "expected_sources": [],
+      "retrieved_ids": [
+        "ONTO01:Adam_Novak",
+        "ONTO01:FK_Mesto",
+        "ONTO01:Trener_Futbalu",
+        "PDF01:p0192:c001",
+        "PDF01:p0138:c001"
+      ],
+      "any_expected_source_at_5": null
+    },
+    {
+      "id": "Q15",
+      "question": "Aká je dnes cena vstupenky na zápas BK_Univerzita?",
+      "expected_sources": [],
+      "retrieved_ids": [
+        "ONTO01:BK_Univerzita",
+        "ONTO01:Trener_Basketbalu",
+        "ONTO01:Eva_Kovacova",
+        "PDF05:p0058:c001",
+        "PDF05:p0036:c001"
+      ],
+      "any_expected_source_at_5": null
+    }
+  ]
+}

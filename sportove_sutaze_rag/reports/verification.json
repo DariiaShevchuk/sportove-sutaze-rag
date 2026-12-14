@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-25",
+  "python": "3.12.14",
+  "platform": "linux",
+  "packages": {
+    "streamlit": "1.67.0",
+    "PyMuPDF": "1.26.6",
+    "numpy": "2.5.5"
+  },
+  "unit_and_integration_tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "streamlit_http_health": {
+    "status": 200,
+    "body": "ok"
+  },
+  "real_corpus": {
+    "pdf_count": 10,
+    "pdf_pages": 867,
+    "chunks": 1938,
+    "ontology_records": 74
+  },
+  "source_hits_at_5": {
+    "found": 13,
+    "questions": 13,
+    "answer_accuracy_measured": false
+  },
+  "real_ollama_embeddings_executed": false,
+  "real_ollama_generation_executed": false,
+  "windows_bat_executed": false,
+  "api_test_backend": "simulated HTTP server; test doubles only in tests"
+}

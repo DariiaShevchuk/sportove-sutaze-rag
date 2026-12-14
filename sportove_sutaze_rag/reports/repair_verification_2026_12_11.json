@@ -1,0 +1,71 @@
+{
+  "created_at": "2026-12-11T16:05:33.564150+00:00",
+  "unit_tests_passed": 23,
+  "unit_tests_failed": 0,
+  "source_hit_at_5": {
+    "matched": 13,
+    "supported_questions": 13,
+    "mode": "lexical",
+    "answer_accuracy": "not_measured"
+  },
+  "original_data_and_metadata_unchanged": [
+    "data/index/chunks.jsonl",
+    "data/index/index_meta.json",
+    "data/ontology/Sportove_sutaze_WEB_simple.owl",
+    "data/ontology/ontology_facts_sk.txt",
+    "data/ontology/ontology_records.jsonl",
+    "data/pdf/01_futbal_pravidla_2026.pdf",
+    "data/pdf/02_futbal_sutazny_poriadok_2026.pdf",
+    "data/pdf/03_basketbal_pravidla_2026_EN.pdf",
+    "data/pdf/04_tenis_rules_2026_EN.pdf",
+    "data/pdf/05_tenis_sutazny_poriadok_STZ.pdf",
+    "data/pdf/06_atletika_pravidla_2026_2027.pdf",
+    "data/pdf/07_atleticke_sutaze_2026.pdf",
+    "data/pdf/08_plavanie_pravidla_2026.pdf",
+    "data/pdf/09_plavanie_sutazny_poriadok_2026.pdf",
+    "data/pdf/10_volejbal_pravidla_2025_2028.pdf",
+    "metadata/documents.json",
+    "metadata/documents_inventory.csv",
+    "metadata/download_results.json",
+    "metadata/ontology_report.json",
+    "metadata/pdf_inspection.json",
+    "metadata/preparation_summary.json",
+    "metadata/test_questions.json"
+  ],
+  "index_fingerprint_matches": true,
+  "ontology_echo_simulation_on_actual_index": {
+    "question": "V ktorom tíme je Adam_Novak podľa našej ontológie?",
+    "retrieved_ids": [
+      "ONTO01:Adam_Novak",
+      "PDF03:p0096:c000",
+      "PDF03:p0064:c000",
+      "PDF03:p0016:c000",
+      "PDF03:p0012:c000",
+      "PDF01:p0004:c000"
+    ],
+    "result": {
+      "answer": "Podľa školskej ontológie je Adam_Novak členom tímu FK_Mesto. [S1] Ide o fiktívny školský príklad.",
+      "sources": [
+        "S1"
+      ],
+      "insufficient_evidence": false,
+      "answer_method": "ontology_facts",
+      "generation_called": true,
+      "generation_attempts": 1
+    }
+  },
+  "missing_goals_simulation": {
+    "question": "Koľko gólov včera strelil Adam_Novak za FK_Mesto?",
+    "result": {
+      "answer": "V dostupných zdrojoch som nenašiel dostatok informácií na spoľahlivú odpoveď.",
+      "sources": [],
+      "insufficient_evidence": true,
+      "generation_called": true,
+      "generation_attempts": 1,
+      "answer_method": "llm"
+    }
+  },
+  "real_ollama_generation_tested": false,
+  "real_ollama_embeddings_tested": false,
+  "note": "Model outputs are controlled simulations. Actual corpus extraction and source lookup were used. This does not measure Qwen quality."
+}

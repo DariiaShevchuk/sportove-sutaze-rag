@@ -1,0 +1,146 @@
+{
+  "created_at": "2026-12-14T11:26:18.617106+00:00",
+  "app_version": "2026-12-14.2",
+  "unit_tests": {
+    "passed": 51,
+    "failed": 0,
+    "model_outputs": "controlled simulations"
+  },
+  "source_files_unchanged": [
+    {
+      "path": "data/index/chunks.jsonl",
+      "sha256": "8557a99e92cdb562671dc7ed812670b9c257605eb6e42e55e151fa36d1b42547"
+    },
+    {
+      "path": "data/index/index_meta.json",
+      "sha256": "bb6e06043c25632468154688a35c2f2dd4baefe9dcb5818acc5157db76f503b5"
+    },
+    {
+      "path": "data/ontology/Sportove_sutaze_WEB_simple.owl",
+      "sha256": "17458cccc8ce30d33a681c022a7cb38e249f542d667b835b4c1efa260441f508"
+    },
+    {
+      "path": "data/ontology/ontology_facts_sk.txt",
+      "sha256": "f9631bd2024de58e98e8e04074e320c0823aa6631070d518b9804c4f5bea2279"
+    },
+    {
+      "path": "data/ontology/ontology_records.jsonl",
+      "sha256": "d2d2454ee2ba3de66138c2f5d43ede5eeee80b3ea8f8a5746e52971e55d380c5"
+    },
+    {
+      "path": "data/pdf/01_futbal_pravidla_2026.pdf",
+      "sha256": "0ab5dcc042659542979d10ea157264cb06cbc17c31b1157d8073ae6d591fd6d7"
+    },
+    {
+      "path": "data/pdf/02_futbal_sutazny_poriadok_2026.pdf",
+      "sha256": "ec8d830e2fae62df4ce3726ed602063951b3394c732b101a2fe23636ce215fa6"
+    },
+    {
+      "path": "data/pdf/03_basketbal_pravidla_2026_EN.pdf",
+      "sha256": "c033fa5b4efdcda4b830c64819c620d09c806309f11cfb44279eaf0ce167d9c6"
+    },
+    {
+      "path": "data/pdf/04_tenis_rules_2026_EN.pdf",
+      "sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+    },
+    {
+      "path": "data/pdf/05_tenis_sutazny_poriadok_STZ.pdf",
+      "sha256": "72926734780fb10221519cafcb267483d8fad7eae87bcf6cfcb18f58dcb2b372"
+    },
+    {
+      "path": "data/pdf/06_atletika_pravidla_2026_2027.pdf",
+      "sha256": "fd25b2612e36204036b5619be920d014d535435d5ed455bcbc228179f4b97fb3"
+    },
+    {
+      "path": "data/pdf/07_atleticke_sutaze_2026.pdf",
+      "sha256": "099b1c4e60d1f95eafb814f6e64b0ed1b146424bff9efb5b36be199f50a0db9f"
+    },
+    {
+      "path": "data/pdf/08_plavanie_pravidla_2026.pdf",
+      "sha256": "40a8f642fdce78ba00a7fff542b5026c26a7bd8e1ba577316132e9c277358501"
+    },
+    {
+      "path": "data/pdf/09_plavanie_sutazny_poriadok_2026.pdf",
+      "sha256": "b219629aae37d5647f81e2c1707592a75b62a202e0ffa938c52f4051b02384b4"
+    },
+    {
+      "path": "data/pdf/10_volejbal_pravidla_2025_2028.pdf",
+      "sha256": "6b64b89e2b5c967dc22ae8948bd4bc68af02a3f52a38e7b86b98535bf9a3a17f"
+    },
+    {
+      "path": "metadata/documents.json",
+      "sha256": "84996f774ff14c8a1d6da666c35891868da68233b9fe463d84faf960108998e7"
+    },
+    {
+      "path": "metadata/documents_inventory.csv",
+      "sha256": "0bb9f2b1ba2775945b2143d57045e1cfb8b797e2db3f912b5d91c1293fb2b04c"
+    },
+    {
+      "path": "metadata/download_results.json",
+      "sha256": "bab485edae773a90c648601d4235294139ced8f1c8040151434331213a717fee"
+    },
+    {
+      "path": "metadata/ontology_report.json",
+      "sha256": "ec00bbb76f38c3abd4286bc22b0e15703965dfe4272505bf0a118bddf0bce7fd"
+    },
+    {
+      "path": "metadata/pdf_inspection.json",
+      "sha256": "7fa0d4898391b5f502953d191425aaa6ce03713239fee210a5bddb00762ffa53"
+    },
+    {
+      "path": "metadata/preparation_summary.json",
+      "sha256": "eec03e02e7c7f5747e969093155007da4b219d76ce236fde5873deba57f4c598"
+    },
+    {
+      "path": "metadata/test_questions.json",
+      "sha256": "30cca7aadbd5ade5a288f52c53a9d7cec88843de24553d2b5bd3c89aa5edefb4"
+    }
+  ],
+  "replayed_failures_on_actual_index": [
+    {
+      "question": "Aká je dnes cena vstupenky na zápas BK_Univerzita?",
+      "simulated_output": "Dnes cena vstupenky na zápas BK_Univerzita je 16 EUR.",
+      "model_calls": 0,
+      "result": {
+        "answer": "V dostupných zdrojoch som nenašiel dostatok informácií na spoľahlivú odpoveď.",
+        "sources": [],
+        "insufficient_evidence": true,
+        "generation_called": false,
+        "answer_method": "evidence_guard",
+        "guard_reason": "V kontexte chýba cena správneho predmetu, mena alebo požadovaný dátum."
+      }
+    },
+    {
+      "question": "Ako sa vyhráva set vo volejbale podľa pravidiel 2025–2028?",
+      "simulated_output": "Set sa hrá do 25 bodov s náskokom dvoch bodov.",
+      "model_calls": 1,
+      "result": {
+        "answer": "Podľa nájdených ustanovení:\n\n> 6.2 VÍŤAZSTVO V SETE (obr. 11/9) Víťazstvo v sete (okrem rozhodujúceho 5. setu) dosahuje družstvo, ktoré prvé dosiahne 25 bodov s rozdielom (vedením) minimálne o dva body. V prípade nerozhodného výsledku 24:24 hra pokračuje až kým nie je dosiahnutý rozdiel dvoch bodov (26:24; 27:25; atď.). (6.3.2) [S1]\n\n> 6.3.2 V prípade nerozhodného výsledku 2:2 na sety sa rozhodujúci (piaty) set hrá do 15 bodov s minimálnym rozdielom 2 bodov. (7.1) [S1]",
+        "sources": [
+          "S1"
+        ],
+        "insufficient_evidence": false,
+        "answer_method": "source_extract",
+        "generation_called": true,
+        "generation_attempts": 1
+      }
+    }
+  ],
+  "user_reported_before_update": {
+    "selected_model": "qwen3:4b",
+    "retrieval_caption": "BM25 + embeddings",
+    "six_response_review": {
+      "correct": 4,
+      "unsupported_ticket_price": 1,
+      "incomplete_rule_answer": 1
+    },
+    "first_volleyball_attempt": "long unfinished output; separate failed attempt"
+  },
+  "post_update_real_llm_test": "pending_user_confirmation",
+  "real_llm_run_in_preparation_environment": false,
+  "limitations": [
+    "Bounded price and linked-rule checks, not universal factual verification.",
+    "Recognized currency forms and explicit dates only; validity intervals are not parsed.",
+    "Related rule and its reference must be present in provided context."
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "doc_id": "PDF01",
+    "status": "exists",
+    "filename": "01_futbal_pravidla_2026.pdf",
+    "bytes": 7646313,
+    "sha256": "0ab5dcc042659542979d10ea157264cb06cbc17c31b1157d8073ae6d591fd6d7"
+  },
+  {
+    "doc_id": "PDF02",
+    "status": "exists",
+    "filename": "02_futbal_sutazny_poriadok_2026.pdf",
+    "bytes": 1903912,
+    "sha256": "ec8d830e2fae62df4ce3726ed602063951b3394c732b101a2fe23636ce215fa6"
+  },
+  {
+    "doc_id": "PDF03",
+    "status": "exists",
+    "filename": "03_basketbal_pravidla_2026_EN.pdf",
+    "bytes": 7909740,
+    "sha256": "c033fa5b4efdcda4b830c64819c620d09c806309f11cfb44279eaf0ce167d9c6"
+  },
+  {
+    "doc_id": "PDF04",
+    "status": "exists",
+    "filename": "04_tenis_rules_2026_EN.pdf",
+    "bytes": 1783506,
+    "sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+  },
+  {
+    "doc_id": "PDF05",
+    "status": "exists",
+    "filename": "05_tenis_sutazny_poriadok_STZ.pdf",
+    "bytes": 1135567,
+    "sha256": "72926734780fb10221519cafcb267483d8fad7eae87bcf6cfcb18f58dcb2b372"
+  },
+  {
+    "doc_id": "PDF06",
+    "status": "exists",
+    "filename": "06_atletika_pravidla_2026_2027.pdf",
+    "bytes": 2493474,
+    "sha256": "fd25b2612e36204036b5619be920d014d535435d5ed455bcbc228179f4b97fb3"
+  },
+  {
+    "doc_id": "PDF07",
+    "status": "exists",
+    "filename": "07_atleticke_sutaze_2026.pdf",
+    "bytes": 923930,
+    "sha256": "099b1c4e60d1f95eafb814f6e64b0ed1b146424bff9efb5b36be199f50a0db9f"
+  },
+  {
+    "doc_id": "PDF08",
+    "status": "exists",
+    "filename": "08_plavanie_pravidla_2026.pdf",
+    "bytes": 901789,
+    "sha256": "40a8f642fdce78ba00a7fff542b5026c26a7bd8e1ba577316132e9c277358501"
+  },
+  {
+    "doc_id": "PDF09",
+    "status": "exists",
+    "filename": "09_plavanie_sutazny_poriadok_2026.pdf",
+    "bytes": 1483371,
+    "sha256": "b219629aae37d5647f81e2c1707592a75b62a202e0ffa938c52f4051b02384b4"
+  },
+  {
+    "doc_id": "PDF10",
+    "status": "exists",
+    "filename": "10_volejbal_pravidla_2025_2028.pdf",
+    "bytes": 1783070,
+    "sha256": "6b64b89e2b5c967dc22ae8948bd4bc68af02a3f52a38e7b86b98535bf9a3a17f"
+  }
+]
